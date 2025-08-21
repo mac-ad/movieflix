@@ -22,38 +22,8 @@ const Nav = () => {
 
   return (
     <div className="nav-container ">
-      <nav className="wrapper ">
-        {/* <div className="burger" onClick={mobileNavHandler}>
-            <FontAwesomeIcon icon={faBars} />
-          </div> */}
+      <nav className="wrapper">
         <Logo />
-        {/* <ul className="nav-list desktop">
-          {navItems.map((item, index) => (
-            <TransparentBgBtn key={`${item}${index}`}>
-              <Link to={item.route}>
-                <li>{item.name}</li>
-              </Link>
-            </TransparentBgBtn>
-          ))}
-        </ul> */}
-        {/* <Button1 className="search-icon icon" onClick={showSearchHandler}>
-          <FontAwesomeIcon icon={faSearch} />
-        </Button1> */}
-        {/* <div className={`search-container ${showSearch ? "visible" : ""}`}>
-          <div className="icon">
-            <FontAwesomeIcon icon={faSearch} />
-          </div>
-          <input type="text" placeholder="Search" />
-          <button className="filter-icon">Filter</button>
-        </div> */}
-        {/* <div className="overlay" onClick={showSearchHandler}></div> */}
-        {/* <div className="search-container-desktop">
-          <div className="icon">
-            <FontAwesomeIcon icon={faSearch} />
-          </div>
-          <input type="text" placeholder="Search" />
-          <button className="filter-icon">Filter</button>
-        </div> */}
       </nav>
       {/* <ul className={`nav-list mobile ${showMobNav ? "visible" : ""}`}>
         <TransparentBgBtn>

@@ -12,7 +12,7 @@ const Hero = ({ banner = null }) => {
   const [userInput, setUserInput] = useState("");
 
   return (
-    <div className="hero-container wrapper-new h-[60vh] md:h-[80vh]">
+    <div className="hero-container wrapper-new h-[40vh]">
       <div>{banner ? banner : null}</div>
       <Search />
     </div>
